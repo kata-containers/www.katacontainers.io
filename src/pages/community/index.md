@@ -37,12 +37,8 @@ Twitter: [@katacontainers](https://twitter.com/katacontainers)
 
 ## Meetings
 
-**Architecture Committee**\
-The Architecture Committee works on the technical direction of the project. Meetings are on Thursdays at 1300 UTC. You can check out the [meeting calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kata-containers), [add this meeting](https://webcal.prod.itx.linuxfoundation.org/lfx/lfHlbC3EUfieggIWlg) to your calendar and find meeting agendas & call info [here](https://etherpad.opendev.org/p/Kata_Containers_Architecture_Committee_Mtgs). 
-
-\
-**Marketing SIG**\
-The Marketing SIG works on developing community content as well as advocacy and outreach. You can get involved with the Marketing SIG on the Kata [mailing list](http://lists.katacontainers.io/cgi-bin/mailman/listinfo) or by visiting #kata-marketing in the [Kata Slack](https://katacontainers.slack.com/).
+**Weekly Community Calls**\
+Meetings are held in alternating time slots to provide everyone around the globe opportunities to join. You can check out the [meeting calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kata-containers), [add this meeting](https://webcal.prod.itx.linuxfoundation.org/lfx/lfHlbC3EUfieggIWlg) to your calendar and find meeting agendas & call info [here](https://etherpad.opendev.org/p/Kata_Containers_Architecture_Committee_Mtgs). 
 
 - - -
 
